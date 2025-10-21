@@ -9,12 +9,16 @@ const MovieCard = ({ movie, addToWatchList }) => {
         className="w-full h-48 object-cover"
       />
       <p className="p-4 text-lg font-semibold">{movie.name}</p>
-      <button
-        className="m-4 w-full bg-blue-500 text-white py-2 px-4 rounded hover:bg-blue-600 transition-colors"
-        onClick={() => addToWatchList(movie)}
-      >
-        Agregar a la Watchlist
-      </button>
+
+      <div className="p-4 pt-0 flex justify-center">
+        <button
+          className=" bg-orange-500 text-white py-2 px-4 rounded hover:bg-orange-700 transition-colors cursor-pointer"
+          onClick={() => addToWatchList(movie)}
+        >
+          Agregar a la Watchlist
+        </button>
+      </div>  
+
     </div>
   );
 };

@@ -1,7 +1,9 @@
 import React, { useState, useEffect } from 'react'
 import WatchlistModal from './components/WatchlistModal'
-import Header from './components/Header'
+import Header from './components/Layout/Header'
 import MovieList from './components/MovieList'
+import Footer from './components/Layout/Footer'
+
 
 const App = () => {
   const [isModalOpen, setIsModalOpen] = useState(false)
@@ -16,6 +18,7 @@ const App = () => {
     <>
       <Header setIsModalOpen = {setIsModalOpen} />
       
+
       <MovieList
         watchlist={watchlist}
         setWatchlist={setWatchlist}  
@@ -27,6 +30,8 @@ const App = () => {
         watchlist={watchlist}
         setWatchlist={setWatchlist}
       />
+
+      <Footer />
     </>
   )
 }
